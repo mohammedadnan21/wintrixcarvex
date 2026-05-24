@@ -1,0 +1,56 @@
+[
+  {
+    "id": "1",
+    "name": "Custom Memorial Stone",
+    "category": "memorial",
+    "price": 2499,
+    "description": "Beautiful laser-engraved memorial stone to honor your loved ones. Customized with names, dates, and heartfelt messages that last forever.",
+    "image": "/products/sample-memorial.jpg",
+    "featured": true
+  },
+  {
+    "id": "2",
+    "name": "Wedding Anniversary Rock",
+    "category": "wedding",
+    "price": 1999,
+    "description": "Celebrate your love with a beautifully engraved stone. Perfect for weddings, anniversaries, and engagements.",
+    "image": "/products/sample-wedding.jpg",
+    "featured": true
+  },
+  {
+    "id": "3",
+    "name": "Pet Memorial Stone",
+    "category": "pet",
+    "price": 1499,
+    "description": "Honor your beloved pet with a custom-engraved memorial stone. Includes name, dates, and a special message or paw print.",
+    "image": "/products/sample-pet.jpg",
+    "featured": true
+  },
+  {
+    "id": "4",
+    "name": "Inspirational Quote Stone",
+    "category": "home_decor",
+    "price": 999,
+    "description": "Add elegance to your home or garden with beautifully engraved motivational quotes on natural stone.",
+    "image": "/products/sample-decor.jpg",
+    "featured": true
+  },
+  {
+    "id": "5",
+    "name": "Religious Prayer Stone",
+    "category": "religious",
+    "price": 1299,
+    "description": "Sacred verses and religious symbols laser-engraved on premium quality stone. Available in all faiths.",
+    "image": "/products/sample-religious.jpg",
+    "featured": false
+  },
+  {
+    "id": "6",
+    "name": "Corporate Award Plaque",
+    "category": "corporate",
+    "price": 3499,
+    "description": "Professional stone awards and recognition plaques for corporate events, achievements, and milestones.",
+    "image": "/products/sample-corporate.jpg",
+    "featured": true
+  }
+]
