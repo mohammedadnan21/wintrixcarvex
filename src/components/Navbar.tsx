@@ -39,16 +39,22 @@ export default function Navbar() {
               Products
             </Link>
             <Link
+              href="/gallery"
+              className="text-sm text-[#a0a0a0] hover:text-[#d4af37] transition-colors"
+            >
+              Gallery
+            </Link>
+            <Link
+              href="/customize"
+              className="text-sm text-[#a0a0a0] hover:text-[#d4af37] transition-colors"
+            >
+              Customize
+            </Link>
+            <Link
               href="/custom-order"
               className="text-sm text-[#a0a0a0] hover:text-[#d4af37] transition-colors"
             >
-              Custom Order
-            </Link>
-            <Link
-              href="/about"
-              className="text-sm text-[#a0a0a0] hover:text-[#d4af37] transition-colors"
-            >
-              About
+              Order
             </Link>
             <Link
               href="/contact"
@@ -111,18 +117,25 @@ export default function Navbar() {
                 Products
               </Link>
               <Link
+                href="/gallery"
+                className="text-[#a0a0a0] hover:text-[#d4af37]"
+                onClick={() => setIsOpen(false)}
+              >
+                Gallery
+              </Link>
+              <Link
+                href="/customize"
+                className="text-[#a0a0a0] hover:text-[#d4af37]"
+                onClick={() => setIsOpen(false)}
+              >
+                Customize
+              </Link>
+              <Link
                 href="/custom-order"
                 className="text-[#a0a0a0] hover:text-[#d4af37]"
                 onClick={() => setIsOpen(false)}
               >
-                Custom Order
-              </Link>
-              <Link
-                href="/about"
-                className="text-[#a0a0a0] hover:text-[#d4af37]"
-                onClick={() => setIsOpen(false)}
-              >
-                About
+                Order
               </Link>
               <Link
                 href="/contact"

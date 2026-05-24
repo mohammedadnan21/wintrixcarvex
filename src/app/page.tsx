@@ -2,6 +2,7 @@ import Link from "next/link";
 import { categories } from "@/data/categories";
 import products from "@/data/products.json";
 import Logo from "@/components/Logo";
+import Testimonials from "@/components/Testimonials";
 
 export default function Home() {
   const featuredProducts = products.filter((p) => p.featured);
@@ -185,6 +186,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Testimonials */}
+      <Testimonials />
 
       {/* CTA Section */}
       <section className="py-20 px-4">
